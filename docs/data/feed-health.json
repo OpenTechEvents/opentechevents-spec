@@ -1,6 +1,6 @@
 {
   "_comment": "Health of the registered adopter feeds, refreshed daily by scripts/check-feeds.mjs. Feeds are validated against the spec version they declare; `supported` false means older than the supported window, which is information, not a failure. `specVersion` and `licenses` are the last values seen, kept through an outage; `licenses` lists every licence a consumer ends up with, feed-level inheritance already resolved. `eventCount` counts entries in the last validated response (all dates and statuses, no deduplication across feeds); null means not measured. `eventCountCheckedAt` is the UTC date of that measurement. `metadata` holds the publisher's description, its translations keyed by language, the feed generation time, the declared coverage window, event languages and available text languages from that same validated response. These values are retained when a response cannot be validated. `updated` is when this status last changed.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "latestSpecVersion": "0.6.0",
   "feeds": [
     {
@@ -13,8 +13,8 @@
       "licenses": [
         "CC0-1.0"
       ],
-      "eventCount": 91,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCount": 90,
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [
           "de",
@@ -28,17 +28,17 @@
           "es"
         ],
         "textLanguageEvents": {
-          "en": 91,
+          "en": 90,
           "es": 35
         },
         "description": "Conference dates and CFP deadlines we track — pick the ones you care about and subscribe",
         "textLanguage": "en",
         "updatedAt": "2026-12-10T13:31:02+00:00",
         "covers": {
-          "from": "2026-12-11"
+          "from": "2026-12-12"
         }
       },
-      "subscribableFeeds": 166,
+      "subscribableFeeds": 164,
       "subscribableSample": {
         "ok": true,
         "checked": [
@@ -49,12 +49,12 @@
       },
       "cors": true,
       "transport": {
-        "bytes": 181482,
+        "bytes": 179987,
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "public, max-age=900",
-        "ttfbMs": 648,
-        "totalMs": 665
+        "ttfbMs": 625,
+        "totalMs": 644
       },
       "failureKind": null,
       "failingSince": null,
@@ -71,7 +71,7 @@
         "CC-BY-4.0"
       ],
       "eventCount": 460,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [
           "ca",
@@ -92,8 +92,8 @@
         "encoding": "br",
         "revalidation": "etag+last-modified",
         "cacheControl": "public, max-age=0, must-revalidate",
-        "ttfbMs": 165,
-        "totalMs": 169
+        "ttfbMs": 327,
+        "totalMs": 346
       },
       "failureKind": null,
       "failingSince": null,
@@ -110,7 +110,7 @@
         "CC-BY-4.0"
       ],
       "eventCount": 167,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [],
         "textLanguages": [
@@ -121,9 +121,9 @@
         },
         "description": "Eventos y meetups tecnológicos de España publicados en eventos.wiki",
         "textLanguage": "es",
-        "updatedAt": "2026-12-11T23:46:12.709Z",
+        "updatedAt": "2026-12-12T22:30:25.728Z",
         "covers": {
-          "from": "2026-09-11"
+          "from": "2026-09-12"
         }
       },
       "subscribableFeeds": 119,
@@ -141,8 +141,8 @@
         "encoding": null,
         "revalidation": null,
         "cacheControl": "public, max-age=1800",
-        "ttfbMs": 4101,
-        "totalMs": 4453
+        "ttfbMs": 3889,
+        "totalMs": 4385
       },
       "failureKind": null,
       "failingSince": null,
@@ -158,8 +158,8 @@
       "licenses": [
         "CC-BY-4.0"
       ],
-      "eventCount": 197,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCount": 194,
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [
           "ca",
@@ -173,24 +173,24 @@
         ],
         "textLanguageEvents": {
           "ca": 52,
-          "en": 197,
+          "en": 194,
           "es": 61
         },
         "description": "In-person tech, startup and AI meetups, hackathons, conferences and workshops in Barcelona.",
         "textLanguage": "en",
         "translations": {},
-        "updatedAt": "2026-12-11T23:46:16.154Z"
+        "updatedAt": "2026-12-12T22:30:29.735Z"
       },
       "subscribableFeeds": 1,
       "subscribableSample": null,
       "cors": true,
       "transport": {
-        "bytes": 699808,
+        "bytes": 693176,
         "encoding": null,
         "revalidation": null,
         "cacheControl": "public, max-age=3600",
-        "ttfbMs": 1936,
-        "totalMs": 1948
+        "ttfbMs": 2055,
+        "totalMs": 2080
       },
       "failureKind": null,
       "failingSince": null,
@@ -207,7 +207,7 @@
         "CC-BY-4.0"
       ],
       "eventCount": 123,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [
           "ca",
@@ -224,7 +224,7 @@
         },
         "description": "Encuentros de IA presenciales, abiertos a cualquiera y gratis o casi.",
         "textLanguage": "es",
-        "updatedAt": "2026-12-11T23:00:32Z"
+        "updatedAt": "2026-12-12T20:07:13Z"
       },
       "subscribableFeeds": 1,
       "subscribableSample": null,
@@ -234,8 +234,8 @@
         "encoding": "br",
         "revalidation": "etag+last-modified",
         "cacheControl": "public, max-age=0, must-revalidate",
-        "ttfbMs": 170,
-        "totalMs": 173
+        "ttfbMs": 255,
+        "totalMs": 275
       },
       "failureKind": null,
       "failingSince": null,
@@ -252,7 +252,7 @@
         "CC0-1.0"
       ],
       "eventCount": 25,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [],
         "textLanguages": [
@@ -277,8 +277,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 75,
-        "totalMs": 76
+        "ttfbMs": 210,
+        "totalMs": 211
       },
       "failureKind": null,
       "failingSince": null,
@@ -295,7 +295,7 @@
         "CC-BY-4.0"
       ],
       "eventCount": 12,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [
           "es",
@@ -319,8 +319,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 161,
-        "totalMs": 161
+        "ttfbMs": 400,
+        "totalMs": 401
       },
       "failureKind": null,
       "failingSince": null,
@@ -337,7 +337,7 @@
         "CC-BY-4.0"
       ],
       "eventCount": 13,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [
           "es",
@@ -356,8 +356,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 143,
-        "totalMs": 144
+        "ttfbMs": 374,
+        "totalMs": 375
       },
       "failureKind": null,
       "failingSince": null,
@@ -374,7 +374,7 @@
         "CC-BY-4.0"
       ],
       "eventCount": 24,
-      "eventCountCheckedAt": "2026-12-11",
+      "eventCountCheckedAt": "2026-12-12",
       "metadata": {
         "eventLanguages": [
           "es"
@@ -400,8 +400,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 61,
-        "totalMs": 62
+        "ttfbMs": 151,
+        "totalMs": 153
       },
       "failureKind": null,
       "failingSince": null,
