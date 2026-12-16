@@ -53,8 +53,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "public, max-age=900",
-        "ttfbMs": 691,
-        "totalMs": 707
+        "ttfbMs": 848,
+        "totalMs": 868
       },
       "failureKind": null,
       "failingSince": null,
@@ -92,8 +92,8 @@
         "encoding": "br",
         "revalidation": "etag+last-modified",
         "cacheControl": "public, max-age=0, must-revalidate",
-        "ttfbMs": 267,
-        "totalMs": 286
+        "ttfbMs": 293,
+        "totalMs": 321
       },
       "failureKind": null,
       "failingSince": null,
@@ -121,7 +121,7 @@
         },
         "description": "Eventos y meetups tecnológicos de España publicados en eventos.wiki",
         "textLanguage": "es",
-        "updatedAt": "2026-12-16T02:29:21.653Z",
+        "updatedAt": "2026-12-16T17:26:24.739Z",
         "covers": {
           "from": "2026-09-16"
         }
@@ -141,8 +141,8 @@
         "encoding": null,
         "revalidation": null,
         "cacheControl": "public, max-age=1800",
-        "ttfbMs": 4723,
-        "totalMs": 5177
+        "ttfbMs": 4295,
+        "totalMs": 4735
       },
       "failureKind": null,
       "failingSince": null,
@@ -158,7 +158,7 @@
       "licenses": [
         "CC-BY-4.0"
       ],
-      "eventCount": 195,
+      "eventCount": 198,
       "eventCountCheckedAt": "2026-12-16",
       "metadata": {
         "eventLanguages": [
@@ -172,25 +172,25 @@
           "es"
         ],
         "textLanguageEvents": {
-          "ca": 52,
-          "en": 195,
-          "es": 62
+          "ca": 53,
+          "en": 198,
+          "es": 63
         },
         "description": "In-person tech, startup and AI meetups, hackathons, conferences and workshops in Barcelona.",
         "textLanguage": "en",
         "translations": {},
-        "updatedAt": "2026-12-16T02:29:25.939Z"
+        "updatedAt": "2026-12-16T17:26:28.796Z"
       },
       "subscribableFeeds": 1,
       "subscribableSample": null,
       "cors": true,
       "transport": {
-        "bytes": 695808,
+        "bytes": 716248,
         "encoding": null,
         "revalidation": null,
         "cacheControl": "public, max-age=3600",
-        "ttfbMs": 2087,
-        "totalMs": 2110
+        "ttfbMs": 2120,
+        "totalMs": 2147
       },
       "failureKind": null,
       "failingSince": null,
@@ -206,7 +206,7 @@
       "licenses": [
         "CC-BY-4.0"
       ],
-      "eventCount": 126,
+      "eventCount": 109,
       "eventCountCheckedAt": "2026-12-16",
       "metadata": {
         "eventLanguages": [
@@ -219,23 +219,23 @@
           "es"
         ],
         "textLanguageEvents": {
-          "en": 126,
-          "es": 126
+          "en": 109,
+          "es": 109
         },
         "description": "Encuentros de IA presenciales, abiertos a cualquiera y gratis o casi.",
         "textLanguage": "es",
-        "updatedAt": "2026-12-15T19:13:21Z"
+        "updatedAt": "2026-12-16T07:13:33Z"
       },
       "subscribableFeeds": 1,
       "subscribableSample": null,
       "cors": true,
       "transport": {
-        "bytes": 218727,
+        "bytes": 188581,
         "encoding": "br",
         "revalidation": "etag+last-modified",
         "cacheControl": "public, max-age=0, must-revalidate",
-        "ttfbMs": 267,
-        "totalMs": 288
+        "ttfbMs": 150,
+        "totalMs": 152
       },
       "failureKind": null,
       "failingSince": null,
@@ -277,8 +277,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 200,
-        "totalMs": 201
+        "ttfbMs": 203,
+        "totalMs": 205
       },
       "failureKind": null,
       "failingSince": null,
@@ -319,8 +319,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 325,
-        "totalMs": 326
+        "ttfbMs": 305,
+        "totalMs": 305
       },
       "failureKind": null,
       "failingSince": null,
@@ -356,8 +356,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 539,
-        "totalMs": 540
+        "ttfbMs": 393,
+        "totalMs": 394
       },
       "failureKind": null,
       "failingSince": null,
@@ -400,8 +400,8 @@
         "encoding": "gzip",
         "revalidation": "etag+last-modified",
         "cacheControl": "max-age=600",
-        "ttfbMs": 126,
-        "totalMs": 127
+        "ttfbMs": 159,
+        "totalMs": 160
       },
       "failureKind": null,
       "failingSince": null,
