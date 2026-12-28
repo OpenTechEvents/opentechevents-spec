@@ -1,10 +1,9 @@
 {
   "https://saraoia.com/eventos-ote.json": {
-    "failures": 1,
-    "since": "2026-12-27",
-    "lastError": "HTTP 503",
-    "kind": "transient",
-    "window": "x",
+    "failures": 0,
+    "since": null,
+    "window": "x.",
+    "kind": null,
     "alerted": false
   }
 }
